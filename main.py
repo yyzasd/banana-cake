@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Entry for make.fun: One Pound, One Perfect Banana Cake.
+"""Entry v2 for make.fun: One Pound, One Perfect Banana Cake.
 
 Writes one complete classic banana cake recipe to /output/entry.txt
 (primary) and to output/entry.txt beside this file (local verification).
 Standard library only: no network, no clock, no randomness.
 
-The recipe is built on one pound (454g) of each of flour, butter, sugar,
-eggs and very ripe bananas, with every amount in pounds and grams,
-ordered mixing and baking steps with times and temperatures, a pan and
-doneness signs a first-time baker can follow, two variation ideas and
-three fail-proof tips covering a moist crumb, an even rise and a banana
-flavour that comes through -- the judge's brief, in its own order.
+v2 is a fresh concept, not a rewording of v1: a two-layer round cake
+built on roasted bananas and the reverse-creaming method, for a velvet
+crumb and a deep caramelised banana flavour. The recipe is built on
+one pound (454g) of each of flour, butter, sugar, eggs and very ripe
+bananas, with every amount in pounds and grams, ordered mixing and
+baking steps with times and temperatures, a pan and doneness signs a
+first-time baker can follow, two variation ideas and three fail-proof
+tips covering a moist crumb, an even rise and a banana flavour that
+comes through -- the judge's brief, in its own order.
 """
 
 import os
@@ -19,20 +22,19 @@ import os
 ENTRY_MIN_CHARS = 1
 ENTRY_MAX_CHARS = 1000
 
-RECIPE = """One Pound, One Perfect Banana Cake — banana in every bite: tender crumb, caramel edges.
+RECIPE = """One Pound, One Perfect Banana Cake — roasted-banana velvet.
 
-1 lb (454g) each: plain flour, soft butter, sugar, eggs (9), very ripe bananas, mashed. Plus 2 tsp baking powder, 1 tsp vanilla, pinch salt.
+Roast 1 lb (454g) very ripe bananas in skins, 350F (175C), 15 min, till black; cool, peel, mash. 1 lb (454g) each: plain flour, soft butter, sugar, eggs (9). Plus 2 tsp baking powder, 1 tsp vanilla, 1/2 tsp salt.
 
-1. Oven 325F (165C). Butter two 9x5-in loaf pans, line bases with parchment.
-2. Cream butter and sugar 4 min till pale.
-3. Add eggs one at a time, then vanilla.
-4. Fold flour, baking powder, salt in two lots, then bananas; stop when combined.
-5. Bake 55-65 min till deep gold and cracked on top, skewer comes out clean.
-6. Cool 15 min in pan, then on rack.
+1. Oven 350F (175C). Butter and flour two 9-in rounds, line bases.
+2. Reverse-cream: beat flour, sugar, baking powder, salt, butter 2 min till sandy.
+3. Whisk eggs, vanilla, banana; add in two lots, beat 30 sec each.
+4. Divide batter; bake 30-35 min till golden, springy, skewer clean.
+5. Cool 10 min in pan, then on a rack.
 
-VARIATIONS: (1) Brown-butter pecan: brown butter, add 100g toasted pecans. (2) Choc swirl: swap 30g flour for cocoa, add 100g dark chips.
+VARIATIONS: (1) Salted caramel: layer with 200g caramel sauce and flaky salt. (2) Tropical: swap 80g flour for coconut, add zest of 1 lime.
 
-TIPS: (1) Moist crumb: stop when flour vanishes — overmixing bakes dry. (2) Even rise: everything room temperature, don't open the oven for the first 45 min — cold air sinks the middle. (3) Banana flavour: use black bananas — starch turned to sugar, so the banana sings."""
+TIPS: (1) Moist crumb: roasted bananas bring syrup — never squeeze dry. (2) Even rise: reverse-creaming coats flour in fat, so no tunnels; stop once eggs are in. (3) Banana flavour: roasting turns starch to honeyed syrup — black skins, maximum banana."""
 
 
 def main():
